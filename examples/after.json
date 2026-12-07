@@ -1,0 +1,4 @@
+[
+  {"id":"volunteer-desk","start":"2026-12-01","weekdays":[2,4],"skip":["2026-12-24"],"add":["2026-12-23"]},
+  {"id":"stock-audit","start":"2026-12-07","until":"2026-12-31","everyWeeks":2,"weekdays":[1],"skip":["2026-12-21"],"add":["2026-12-22"]}
+]
